@@ -1,0 +1,8 @@
+
+x=5
+y=6
+print(x,y)
+z=x
+x=y
+y=z
+print(x,y)
